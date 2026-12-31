@@ -1,0 +1,15 @@
+{
+  "format": "linshe-mod/1",
+  "name": "外挂心智",
+  "description": "给邻舍.EXE 角色加一层不改角色卡的附加心智：情绪、会缓慢变化的倾向、可查看/修正/删除/添加的记忆事件、最高 4096 条、关联图谱与按话题回想。仅私聊用户回合注入；依赖宿主 5.1.0 内部模型客户端。",
+  "nsfw": false,
+  "sha256": "3be605e4d7f17b2ee5c7374001707eafdb4a736f2e805005e86872795fc1a826",
+  "packages": [
+    {
+      "type": "code",
+      "id": "local.mind-layer",
+      "version": "0.1.0",
+      "sha256": "7a7c9a809f3e9cdf3c37ca9e18339b499650ee34cb61ab463df0b36d668a48d8"
+    }
+  ]
+}
